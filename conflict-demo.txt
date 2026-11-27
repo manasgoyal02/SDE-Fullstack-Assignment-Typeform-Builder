@@ -1,3 +1,3 @@
 Project Name: Typeflow
-Project Status: Feature A Completed
+Project Status: Features A and B Successfully Merged
 Maintained By: Manas Goyal

@@ -158,3 +158,11 @@ body { min-width: 0; }
   .response-card time { display: block; max-width: 100%; margin-top: .5rem; }
 }
 
+/* Keep question-type choices readable at every viewport size. */
+.type-menu { width: min(250px, calc(100vw - 1rem)); padding: 6px; }
+.type-menu button { min-height: 40px; gap: 12px; align-items: center; padding: 10px 12px; line-height: 1.25; }
+.type-menu b { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 24px; width: 24px; height: 24px; }
+.type-menu button > span:last-child { min-width: 0; }
+@media (max-width: 47.5rem) {
+  .question-nav .type-menu { position: absolute; top: calc(100% - .25rem); left: .5rem; }
+}
